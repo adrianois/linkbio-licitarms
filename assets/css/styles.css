@@ -52,15 +52,10 @@
   /* ---------- hero ---------- */
   header.hero{padding:38px 0 8px;text-align:center}
   .logo-mark{
-    width:76px;height:76px;margin:0 auto 16px;border-radius:22px;
-    background:var(--blue);
-    border:1px solid rgba(92,225,232,.35);
-    box-shadow:0 14px 34px rgba(0,0,0,.38), inset 0 0 0 6px rgba(1,24,76,.22);
-    display:grid;place-items:center;position:relative;overflow:hidden;
+    display:block;width:128px;height:128px;object-fit:cover;
+    margin:0 auto 16px;border-radius:50%;
+    box-shadow:0 14px 34px rgba(0,0,0,.38);
   }
-  .logo-mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--gold)}
-  .logo-mark span{font-family:"Sora",sans-serif;font-weight:800;font-size:30px;color:#fff;letter-spacing:-.04em;line-height:1}
-  .logo-mark span b{color:var(--yellow);font-weight:800}
   .brand{font-family:"Sora",sans-serif;font-weight:800;font-size:clamp(30px,7vw,42px);letter-spacing:-.03em;line-height:1.02;margin:0;color:#fff}
   .brand .ms{color:var(--yellow)}
   .brand .dot{color:var(--cyan)}
